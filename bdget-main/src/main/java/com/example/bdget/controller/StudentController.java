@@ -54,4 +54,8 @@ public class StudentController {
     public void deleteStudent(@PathVariable Long id){
         studentService.deleteStudent(id);
     }
+    @GetMapping("/bienvenida")
+public String bienvenida() {
+    return "✨ Bienvenida Constanza 💜 Proyecto BDGET funcionando correctamente ✨";
+    }  
 }
